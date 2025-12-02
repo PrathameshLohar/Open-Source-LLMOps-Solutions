@@ -1,0 +1,3 @@
+[submodule "try-huggingface"]
+	path = try-huggingface
+	url = https://github.com/alfredodeza/try-huggingface.git
