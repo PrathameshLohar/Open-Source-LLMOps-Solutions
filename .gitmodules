@@ -7,3 +7,6 @@
 [submodule "synthetic-datasets"]
 	path = synthetic-datasets
 	url = https://github.com/alfredodeza/synthetic-datasets.git
+[submodule "huggingface-onnx"]
+	path = huggingface-onnx
+	url = https://github.com/alfredodeza/huggingface-onnx.git
