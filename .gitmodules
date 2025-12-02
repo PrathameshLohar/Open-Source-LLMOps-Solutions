@@ -4,3 +4,6 @@
 [submodule "rust-ner"]
 	path = rust-ner
 	url = https://github.com/alfredodeza/rust-ner.git
+[submodule "synthetic-datasets"]
+	path = synthetic-datasets
+	url = https://github.com/alfredodeza/synthetic-datasets.git
