@@ -1,0 +1,6 @@
+fastapi
+pydantic
+pandas
+openai
+qdrant-client
+sentence-transformers
